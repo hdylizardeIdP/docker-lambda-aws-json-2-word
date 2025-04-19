@@ -1,0 +1,38 @@
+{
+    "Records": [
+        {
+            "eventVersion": "2.1",
+            "eventSource": "aws:s3",
+            "awsRegion": "us-east-1",
+            "eventTime": "2025-04-17T16:36:31.628Z",
+            "eventName": "ObjectCreated:Put",
+            "userIdentity": {
+                "principalId": "AWS:AROA53FGQOT4RAGXWYI45:hdyS3transcribe"
+            },
+            "requestParameters": {
+                "sourceIPAddress": "3.235.63.203"
+            },
+            "responseElements": {
+                "x-amz-request-id": "X82EZDQHWTS0F7ZA",
+                "x-amz-id-2": "xt2E9bOCcz1dkkU5jlNoC0WvNZqXi6cuC5dWDIVg+dd4zmsUTcvk0iLU53Xn6foph2+vkAqJf0kdBb49hkBnLCajMy7Q8iNt"
+            },
+            "s3": {
+                "s3SchemaVersion": "1.0",
+                "configurationId": "75e5c84a-0116-47ca-9a79-4a520d63685d",
+                "bucket": {
+                    "name": "hdy-transcribe-output",
+                    "ownerIdentity": {
+                        "principalId": "A1J1AELIOV0WB7"
+                    },
+                    "arn": "arn:aws:s3:::hdy-transcribe-output"
+                },
+                "object": {
+                    "key": "RebecaJenn4-18-25.m4a-transcription-20250419005318.json",
+                    "size": 139605,
+                    "eTag": "fd91094261d60fbf9ce51189fa80960a",
+                    "sequencer": "0068012E0F8F8B25B7"
+                }
+            }
+        }
+    ]
+}
